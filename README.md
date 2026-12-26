@@ -46,4 +46,4 @@
 ## التواصل
 
 - الموقع: [rafek-adel.lovable.app](https://rafek-adel.lovable.app)
-- واتساب: [01015253108](https://wa.me/201015253108)
+- واتساب: [01055289415](https://wa.me/201055289415)
